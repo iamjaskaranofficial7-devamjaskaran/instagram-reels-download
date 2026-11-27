@@ -1,0 +1,70 @@
+REELSAVE STUDIO — CLOUDFLARE PAGES DEPLOYMENT (FIXED)
+========================================================
+
+PROJECT TYPE
+This is a plain static HTML/CSS/JavaScript website.
+index.html is located directly at the repository/project root.
+No Node build, npm install, or compilation is required.
+
+IMPORTANT: CLOUDFLARE "ROOT DIRECTORY NOT FOUND"
+This error is caused by Cloudflare's dashboard Root directory setting,
+not by HTML/CSS/JavaScript code.
+
+For a Git-connected Cloudflare PAGES project:
+- Framework preset: None / Static HTML (if shown)
+- Root directory (advanced): leave EMPTY
+- Build command: leave EMPTY, or use `exit 0` if Cloudflare requires a command
+- Build output directory: `.` (the repository root)
+- Do not enter an Android local path such as /storage/emulated/0/Download/...
+- Do not enter the ZIP filename as the root directory
+- Do not use `npx wrangler deploy` as a Pages build command
+- Pages Git deployment does not need a custom deploy or preview command
+
+GITHUB REPOSITORY STRUCTURE
+Upload/extract the project so the repository root contains:
+index.html
+styles.css
+app.js
+core.js
+about.html
+privacy.html
+terms.html
+contact.html
+copyright.html
+assets/logo.svg
+(and the other included files)
+
+Do not upload the project as a nested folder if that makes index.html appear one level down.
+If the repository root shows a folder named ReelSave-Studio and index.html is inside it,
+either move the files to the repository root or set Root directory to that actual folder name.
+
+DEPLOY USING CLOUDFLARE PAGES
+1. Cloudflare Dashboard > Workers & Pages.
+2. Create application > Pages > Connect to Git.
+3. Select the GitHub repository containing these files.
+4. Choose the production branch (usually main).
+5. Set the build settings listed above.
+6. Save and deploy.
+7. Open the generated *.pages.dev URL.
+
+If the project was accidentally created as a Worker with a custom Deploy command:
+create a Cloudflare Pages project instead, or remove the custom Worker deployment configuration.
+A static website does not require a Worker deploy command.
+
+DIRECT UPLOAD ALTERNATIVE
+Use Cloudflare Pages Direct Upload and upload the extracted website files/assets with
+index.html at the top level. Do not upload a ZIP inside another directory if the dashboard
+expects the extracted asset directory.
+
+BEFORE PUBLIC LAUNCH
+- Replace support-email placeholders with an email you monitor.
+- Review Privacy Policy and Copyright pages.
+- Use only your own Google AdSense publisher code and the exact ads.txt line supplied
+  by your AdSense account.
+- AdSense approval and ad display are not guaranteed.
+
+LEGAL / FUNCTIONAL NOTE
+The site supports local video files and direct video URLs only where the browser and
+source host permit access. It does not promise arbitrary website downloads, guaranteed
+1080p/4K, or bypassing DRM/access restrictions. Use only content you own or are
+authorized to download.
